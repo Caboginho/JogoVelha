@@ -1,0 +1,20 @@
+@startuml
+package "Aplicação" {
+ [main]
+ [Game]
+}
+package "Interface OpenGL / GLUT" {
+ [Renderer]
+ [Input]
+}
+package "Recursos" {
+ [Utils]
+ [Audio]
+}
+[main] --> [Game]
+[main] --> [Renderer]
+[main] --> [Input]
+[Game] --> [Renderer]
+[Game] --> [Utils]
+[Game] --> [Audio]
+@enduml

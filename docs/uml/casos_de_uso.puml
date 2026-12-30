@@ -1,0 +1,16 @@
+@startuml
+left to right direction
+actor Jogador
+rectangle "Jogo da Velha" {
+ usecase "Iniciar jogo" as U1
+ usecase "Selecionar casa" as U2
+ usecase "Exibir tabuleiro" as U3
+ usecase "Verificar vitória ou empate" as U4
+ usecase "Reiniciar partida" as U5
+}
+Jogador --> U1
+Jogador --> U2
+U2 --> U3
+U2 --> U4
+Jogador --> U5
+@enduml
